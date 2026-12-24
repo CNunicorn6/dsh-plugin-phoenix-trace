@@ -1,0 +1,6 @@
+- insert:
+    - id: phoenix-trace
+      name: dsh-plugin-phoenix-trace
+      config:
+        tokenFile: ~/.dsh/secrets/phoenix-otel.token
+        captureContent: false

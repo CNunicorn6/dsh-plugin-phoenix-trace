@@ -1,0 +1,58 @@
+{
+  "name": "dsh-plugin-phoenix-trace",
+  "version": "0.1.0",
+  "description": "Emit DeepSeek Harness turns, model calls and tool calls as OpenInference OTLP spans to Arize Phoenix.",
+  "license": "MIT",
+  "author": "DXY (https://github.com/CNunicorn6)",
+  "homepage": "https://github.com/CNunicorn6/dsh-plugin-phoenix-trace#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CNunicorn6/dsh-plugin-phoenix-trace.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CNunicorn6/dsh-plugin-phoenix-trace/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "arize",
+    "phoenix",
+    "opentelemetry",
+    "openinference",
+    "tracing",
+    "observability"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "1.9.1",
+    "@opentelemetry/exporter-trace-otlp-proto": "0.222.0",
+    "@opentelemetry/resources": "2.11.0",
+    "@opentelemetry/sdk-trace-base": "2.11.0",
+    "@opentelemetry/sdk-trace-node": "2.11.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

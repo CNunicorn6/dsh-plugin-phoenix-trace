@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Phoenix 追踪",
+    "description": "把 DeepSeek Harness 的每个 turn、模型调用和工具调用作为 OpenInference OTLP span 发送到 Arize Phoenix，便于在 Phoenix 中查看。",
+    "detail": "docs/DETAIL.md"
+  }
+}

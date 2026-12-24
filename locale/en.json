@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Phoenix tracing",
+    "description": "Sends each DeepSeek Harness turn, model call and tool call to Arize Phoenix as an OpenInference OTLP span, so harness activity can be inspected in Phoenix.",
+    "detail": "docs/DETAIL.md"
+  }
+}
